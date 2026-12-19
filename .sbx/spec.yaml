@@ -7,7 +7,7 @@ permissions:
       - "*"
 sandbox:
   image: "docker.io/freecoderhub/sbx-maki-rust:latest"
-  entrypoint: ["maki", "--yolo"]
+  entrypoint: ["maki"]
 agentInstructions:
   content: |
     Inside Docker sandbox. `sudo` is passwordless for package installs.
@@ -26,7 +26,7 @@ setup:
       command: /home/agent/.cargo/bin/rustup update > /tmp/update_rust.txt 2>&1
     - description: "Update Maki"
       user: "1000"
-      command: /usr/bin/curl -fsSL https://maki.sh/install.sh | sh > /tmp/update_maki.txt 2>&1
+      command: curl -fsSL https://maki.sh/install.sh | GITHUB_TOKEN="" GH_TOKEN="" sh > /tmp/update_maki.txt 2>&1
     - description: "Update sandbox persistence"
       user: "0"
       command: |
