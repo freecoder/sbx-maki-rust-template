@@ -1,0 +1,2 @@
+-- Project-level Maki configuration and custom Lua plugins.
+-- See https://maki.sh for provider and plugin examples.
