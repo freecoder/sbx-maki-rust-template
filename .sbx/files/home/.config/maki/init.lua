@@ -1,4 +1,10 @@
 maki.setup({
+	ui = {
+	    splash_animation = false,
+	},
+	instructions = {
+	    files = { "AGENTS.md" },
+	},
 	trust = {
 	    paths = { "/**" },
 	    prompt = false,
