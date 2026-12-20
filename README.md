@@ -1,6 +1,6 @@
 # sbx-maki-rust-template
 
-Starter template for building Rust projects with [Maki](https://maki.sh "Maki homepage") inside an isolated [Docker sandbox](https://docker.com "Docker homepage") (`docker.io/freecoderhub/sbx-maki-rust:latest`).
+Starter template for building Rust projects with [Maki](https://maki.sh "Maki homepage") inside an isolated [Docker sandbox](https://docs.docker.com/sandboxes-cli/install/) (`docker.io/freecoderhub/sbx-maki-rust:latest`).
 
 ## Repository Layout
 
