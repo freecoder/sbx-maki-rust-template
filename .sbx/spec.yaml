@@ -7,7 +7,7 @@ permissions:
       - "*"
 sandbox:
   image: "docker.io/freecoderhub/sbx-maki-rust:latest"
-  entrypoint: ["maki"]
+  entrypoint: ["maki", "--yolo", "--append-system-prompt", "CRITICAL: Read and process AGENTS.md now!"]
 agentInstructions:
   content: |
     Inside Docker sandbox. `sudo` is passwordless for package installs.

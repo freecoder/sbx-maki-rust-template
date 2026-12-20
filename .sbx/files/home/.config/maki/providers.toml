@@ -2,7 +2,7 @@
 display_name = "SGLang Local"
 protocol = "openai"
 base_url = "http://192.168.0.14:8000/v1"
-default_model = "sglang/Qwen/Qwen4-35B-A3B-FP8"
+api_key = "not-needed"
 
 [[sglang.models]]
 id = "Qwen/Qwen4-35B-A3B-FP8"
@@ -16,3 +16,4 @@ off = { reasoning_effort = "off" }
 low = { reasoning_effort = "low" }
 medium = { reasoning_effort = "high" }
 high = { reasoning_effort = "high" }
+
